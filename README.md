@@ -45,7 +45,7 @@ Il faut Python 3.10 ou plus récent.
 
 ```bash
 # 1. Récupérer le projet
-git clone <adresse-du-depot>
+git clone https://github.com/Gloriaamdk/Analyse_vente.git
 cd Analyse_vente
 
 # 2. Créer et activer un environnement virtuel
@@ -58,6 +58,8 @@ pip install -r requirements.txt
 # 4. Ouvrir le notebook
 jupyter notebook notebooks/analyse_ventes_cafe.ipynb
 ```
+
+Tu peux aussi ouvrir le notebook directement dans Google Colab : https://colab.research.google.com/github/Gloriaamdk/Analyse_vente/blob/main/notebooks/analyse_ventes_cafe.ipynb
 
 Ensuite, exécute les cellules dans l'ordre (Maj + Entrée).
 
